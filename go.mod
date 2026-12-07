@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/Raqbit/mc-pinger v0.2.4
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/gliderlabs/ssh v0.3.8
 	github.com/google/uuid v1.6.0
 	github.com/itzg/go-flagsfiller v1.19.0
