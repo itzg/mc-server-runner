@@ -1,6 +1,6 @@
 module github.com/itzg/mc-server-runner
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/Raqbit/mc-pinger v0.2.4
