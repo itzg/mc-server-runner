@@ -334,7 +334,7 @@ func sendCommand(stdin io.Writer, cmd ...string) error {
 	if hasRconCli() {
 		return sendRconCommand(cmd...)
 	} else {
-		_, err := stdin.Write([]byte(strings.Join(cmd, " ")))
+		_, err := stdin.Write([]byte(strings.Join(cmd, " ") + "\n"))
 		return err
 	}
 }
